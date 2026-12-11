@@ -1,16 +1,28 @@
-## Hi there 👋
+### Hi, I'm Elie — building at the intersection of computation, math, and deep inquiry.
 
-<!--
-**Elietaha/elietaha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Computer Science** student focused on **AI Engineering**, bringing an earlier foundation in **Pharmacy** alongside a strong interest in **applied mathematics**, **quantum physics**, and **philosophy**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Focus & Foundations
+
+![Computer Science](https://img.shields.io/badge/Computer_Science-0F172A?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![AI Engineering](https://img.shields.io/badge/AI_Engineering-1E293B?style=for-the-badge&logo=openai&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linear Algebra & Math](https://img.shields.io/badge/Linear_Algebra_%26_Math-4338CA?style=for-the-badge&logo=wolframmathematica&logoColor=white)
+![Quantum Physics](https://img.shields.io/badge/Quantum_Physics-0D9488?style=for-the-badge&logo=atom&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+---
+
+#### Core Pillars
+- **Direction:** Computer Science → AI Engineering & intelligent systems
+- **Analytical Core:** Linear algebra, probability, first-principles thinking, and quantum curiosity
+- **Mindset:** High knowledge consumption, precision from pharmacy, and broad, long-term ambition
+
+> *"Man is a rope, tied between beast and overman—a rope over an abyss."* — **Friedrich Nietzsche**
+
+This space documents my code, experiments, mathematical/conceptual explorations, and ongoing growth as I build toward larger systems and ideas.
+
+
